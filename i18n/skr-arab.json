@@ -1,0 +1,32 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-socialcomments-desc": "BlueSpiceSocial کیتے تبصرہ سہولت",
+	"bs-socialcomments-type": "تبصرہ",
+	"bs-socialcomments-commenttext": "{{PLURAL:$1|تبصرہ|تبصرے}} ($1)",
+	"bs-socialcomments-header-create": "اتھاں جواب ݙیو...",
+	"bs-socialcomments-header": "[[User:$1|$2]] تبصرہ کیتا \"[[$6|$7]]\"",
+	"bs-socialcomments-var-commentcount": "تبصریاں دی ڳݨتری",
+	"bs-social-comment-event-create": "{{GENDER:$1|تبصرہ چھوڑیا}} صفحے $2 تے",
+	"bs-social-comment-event-create-desc": "نواں تبصرہ",
+	"bs-social-comment-event-own-create": "{{GENDER:$1|تبصرہ چھوڑیا}} تُہاݙے پوسٹ تے، صفحے $2 تے",
+	"bs-social-comment-event-own-create-desc": "تُہاݙے پوسٹ دا نواں جواب",
+	"bs-social-comment-event-edit": "{{GENDER:$1|تبصرہ سودھیا}} صفحے $2 تے",
+	"bs-social-comment-event-edit-desc": "تبصرہ سودھیا ڳئے",
+	"bs-social-comment-event-own-edit": "{{GENDER:$1|تبصرہ سودھیا}} تُہاݙے پوسٹ تے، صفحے $2 تے",
+	"bs-social-comment-event-own-edit-desc": "تُہاݙے پوسٹ تے تبصرہ سودھیا ڳئے",
+	"bs-social-comment-event-delete": "{{GENDER:$1|تبصرہ مٹایا}} صفحے $2 تے",
+	"bs-social-comment-event-delete-desc": "تبصرہ مٹایا ڳئے",
+	"bs-social-comment-event-own-delete": "{{GENDER:$1|تبصرہ مٹایا}} تُہاݙے پوسٹ تے، صفحے $2 تے",
+	"bs-social-comment-event-own-delete-desc": "تُہاݙے پوسٹ تے تبصرہ مٹایا ڳئے",
+	"bs-social-notification-comment-primary-link-label": "تبصرہ ݙیکھو",
+	"bs-social-comment-for-user-event-create": "{{GENDER:$1|تبصرہ چھوڑیا}} $2 تے",
+	"bs-social-comment-for-user-event-create-desc": "تُہاݙے ورتن آلے صفحے تے نواں تبصرہ",
+	"bs-social-comment-for-user-event-edit": "{{GENDER:$1|تبصرہ سودھیا}} $2 تے",
+	"bs-social-comment-for-user-event-edit-desc": "تُہاݙے ورتن آلے صفحے تے تبصرہ سودھیا ڳئے",
+	"bs-social-comment-for-user-event-delete": "{{GENDER:$1|تبصرہ مٹایا}} $2 تے",
+	"bs-social-comment-for-user-event-delete-desc": "تُہاݙے ورتن آلے صفحے تے تبصرہ مٹایا ڳئے"
+}
